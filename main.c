@@ -30,5 +30,11 @@ int main() {
 	free(arr);
 	printf("Memoria liberada.\n");
 	
+	// Inicializar y mostrar los elementos del arreglo
+	printf("Inicializando y mostrando los elementos del arreglo:\n");
+	for (int i = 0; i < n; i++) {
+		arr[i] = i * 100; // Asignamos un valor simple para el ejemplo
+		printf("Elemento en indice %d: %d\n", i, arr[i]);
+	}
 	return 0; // Terminación exitosa del programa
 }
